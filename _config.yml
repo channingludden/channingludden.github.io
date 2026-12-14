@@ -12,8 +12,8 @@ photo: LuddenC_ThuleAB_Portrait.jpg  # place your photo in images/
 # ============================================================
 links:
   google_scholar: "https://scholar.google.com/citations?user=UgUcQtQAAAAJ"
-  github: "https://github.com/channingludden"
-  researchgate: "https://www.researchgate.net/"
+  github: ""
+  researchgate: ""
   orcid: "https://orcid.org/0009-0001-4475-2808"
   twitter: ""
   linkedin: ""
@@ -48,13 +48,13 @@ analytics:
 # navbar text without changing the URL.
 nav_pages:
   - name: about
-  - name: publications
-  - name: talks
   - name: research
-  - name: software
-  - name: team
+  - name: publications
+  #- name: talks
   - name: teaching
-  - name: blog
+  #- name: software
+  #- name: team
+  #- name: blog
 
 # ============================================================
 # STEP 5: Publications (assets/ref.bib)
@@ -62,8 +62,8 @@ nav_pages:
 # Your name is bolded in the publication list. Write it exactly as it
 # appears in the rendered list ("Last, F. M."); list the longest form first.
 scholar:
-  last_name: Feynman
-  first_name: ["R. P.", "R."]
+  last_name: Ludden
+  first_name: ["C."]
   style: citesty
   locale: en
   source: /assets/
