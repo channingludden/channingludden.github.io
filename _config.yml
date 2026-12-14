@@ -5,16 +5,16 @@ name: "Channing Ludden"
 title: "Ph.D. Candidate in Aerospace Engineering"
 institution: "University of Florida"
 email: luddenc@ufl.edu
-photo: LuddenC_ThuleAB_Headshot.jpg  # place your photo in images/
+photo: LuddenC_ThuleAB_Portrait.jpg  # place your photo in images/
 
 # ============================================================
 # STEP 2: Your Links (optional -- leave blank to hide an icon)
 # ============================================================
 links:
-  google_scholar: "https://scholar.google.com/citations?user=B7vSqZsAAAAJ"
-  github: "https://github.com/"
+  google_scholar: "https://scholar.google.com/citations?user=UgUcQtQAAAAJ"
+  github: "https://github.com/channingludden"
   researchgate: "https://www.researchgate.net/"
-  orcid: ""
+  orcid: "https://orcid.org/0009-0001-4475-2808"
   twitter: ""
   linkedin: ""
   cv: ""  # e.g., "papers/cv.pdf"
