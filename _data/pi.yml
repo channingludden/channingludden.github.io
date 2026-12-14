@@ -4,8 +4,11 @@
 
 # EXAMPLE -- replace or delete
 - education:
-    - "(1942) Ph.D. Physics, Princeton University"
-    - "(1939) B.S. Physics, Massachusetts Institute of Technology"
+    - "2023–Present: Ph.D. Candidate, Aerospace Engineering, University of Florida"
+    - "2015–2017: M.S., Mechanical Engineering, Arizona State University"
+    - "2011–2015: B.S.E., Mechanical Engineering, Arizona State University"
+
   educationshort:
-    - "(1942) Ph.D. Physics, Princeton"
-    - "(1939) B.S. Physics, MIT"
+    - "Ph.D. Aerospace Engineering, UF (In Progress)"
+    - "M.S. Mechanical Engineering, ASU (2017)"
+    - "B.S.E. Mechanical Engineering, ASU (2015)"
