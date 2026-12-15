@@ -17,13 +17,13 @@
   title: "Advanced Mathematical Methods for Engineers"
   term: "Arizona State University"
   role: "Teaching Assistant"
-  description: "Delivered undergraduate lectures in numerical methods for engineering applications."
+  description: "Delivered undergraduate lectures."
 
 - course: "MEE 323"
   title: "Computer-Aided Engineering II"
   term: "Arizona State University"
   role: "Classroom Instruction"
-  description: "Delivered undergraduate instruction in computer-aided engineering using ANSYS."
+  description: "Delivered undergraduate lectures in ANSYS software."
 
 - course: "MEE 340"
   title: "Thermofluids II"
@@ -35,10 +35,10 @@
   title: "Nuclear Power Engineering"
   term: "Arizona State University"
   role: "Grader"
-  description: "Graded undergraduate coursework under Dr. Keith Holbert."
+  description: "Graded undergraduate coursework."
 
 - course: "Engineering Tutoring Center"
   title: "Undergraduate Tutoring"
   term: "Arizona State University"
   role: "Lead Tutor"
-  description: "Provided undergraduate academic tutoring and served in a lead tutor capacity."
+  description: "Provided undergraduate engineering tutoring and coordinated on-shift team of 5-10 tutors."
