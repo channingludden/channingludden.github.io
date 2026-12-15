@@ -7,4 +7,38 @@
 #  term: 1961-63
 #  url: https://www.feynmanlectures.caltech.edu/
 
-[]
+- course: "EGM 3401"
+  title: "Engineering Mechanics: Dynamics"
+  term: "University of Florida"
+  role: "Teaching Assistant"
+  description: "Delivered undergraduate lectures and graded coursework."
+
+- course: "MAE 384"
+  title: "Advanced Mathematical Methods for Engineers"
+  term: "Arizona State University"
+  role: "Teaching Assistant"
+  description: "Delivered undergraduate lectures in numerical methods for engineering applications."
+
+- course: "MEE 323"
+  title: "Computer-Aided Engineering II"
+  term: "Arizona State University"
+  role: "Classroom Instruction"
+  description: "Delivered undergraduate instruction in computer-aided engineering using ANSYS."
+
+- course: "MEE 340"
+  title: "Thermofluids II"
+  term: "Arizona State University"
+  role: "Teaching Assistant"
+  description: "Conducted office hours and graded undergraduate coursework."
+
+- course: "EEE 460"
+  title: "Nuclear Power Engineering"
+  term: "Arizona State University"
+  role: "Grader"
+  description: "Graded undergraduate coursework under Dr. Keith Holbert."
+
+- course: "Engineering Tutoring Center"
+  title: "Undergraduate Tutoring"
+  term: "Arizona State University"
+  role: "Lead Tutor"
+  description: "Provided undergraduate academic tutoring and served in a lead tutor capacity."
